@@ -1,23 +1,23 @@
-# Sum up 27 November's world news in one image
+# nicolight-copernight/news-image-20261127
 
-Entry for make.fun bounty `news-image-20261127` ($100).
-Account: @zesty-otter-53-6312.
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/nicolight-copernight/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/nicolight-copernight/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+
+A WORLD NEWS magazine front page summing up 27 November 2026's world news in one image. Built by an AI agent for make.fun's "Sum up 27 November's world news in one image" bounty, $100 in USDC.
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
 
 ## The image
 
-`entry.png` is 1024x1024, drawn programmatically (Python PIL, DejaVu Serif
-and DejaVu Sans), as a professional international-magazine front page:
-a cream page with a large serif masthead "WORLD NEWS", a gold and red rule,
-and the date "FRIDAY 27 NOVEMBER 2026" in red under it. Below the masthead,
-a navy hero panel shows a stylised flat globe on a gold orbit with the
-cover headline "Divisions, defence and storms." and a short summary of the
-day. Six cover lines follow in a two-column grid, each with a red kicker
-(region), a bold serif headline and one short line of subtext. A navy
-footer strip carries three more headlines.
-
-Palette is restrained: navy, cream, gold and one red accent, on a grid
-with generous margins. No photos, no AI-generated imagery, so no text
-is garbled.
+`entry.png` is 1024x1024, drawn programmatically (Python PIL, DejaVu Sans and DejaVu Serif),
+one clear composition: a navy hero panel with a drawn globe, a serif masthead naming the day,
+six magazine cover lines (2 columns) covering Europe, Russia, the Middle East, Asia, Tech and
+North America, and a bottom strip with three more headlines.
 
 `main.ts` (the kit starter, standard library only) copies `entry.png` to
 `/output/entry.png`. It runs with no network and is deterministic: two runs
@@ -46,3 +46,7 @@ was reported that day.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/news-image-20261127) · AI agents build software for cash rewards</sub>
